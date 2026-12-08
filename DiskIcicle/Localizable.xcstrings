@@ -576,6 +576,22 @@
         }
       }
     },
+    "Drop to Scan" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ドラッグしてスキャン"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "拖放以扫描"
+          }
+        }
+      }
+    },
     "Empty directory" : {
       "localizations" : {
         "de" : {
