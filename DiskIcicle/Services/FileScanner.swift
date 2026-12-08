@@ -77,7 +77,7 @@ struct FileScanner {
                     let path = childURL.path
                     
                     if (isMount && childURL.path != rootURL.path) ||
-                        path == "/Volumes" || path == "/dev" || path == "/Network" || path == "/cores" || path == "/.nofollow" {
+                        path == "/Volumes" || path == "/dev" || path == "/Network" || path == "/cores" || path == "/.nofollow/" {
                         continue
                     }
                     
